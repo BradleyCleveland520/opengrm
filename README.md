@@ -11,7 +11,7 @@
 [![Pynini Wheels](https://github.com/google-research/opengrm/actions/workflows/wheels.yml/badge.svg)](https://github.com/google-research/opengrm/actions/workflows/wheels.yml)
 
 OpenGrm is a collection of open-source libraries for constructing, combining,
-applying and searching formal grammars and related representations, using the
+applying and searching formal grammars and related representations, using the 
 [OpenFst](https://github.com/google-research/openfst) library for their 
 underlying finite-state models. This collection includes:
 
